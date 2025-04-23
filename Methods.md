@@ -20,7 +20,7 @@ public static int[] FindAllOccurrences(string source, string substring)
 ```
 
 **Метод для замены всех вхождений подстроки в строке**
-``` charp
+``` csharp
 public static string ReplaceAll(string source, string oldValue, string newValue, bool ignoreCase = false)
 {
     if (string.IsNullOrEmpty(source) || string.IsNullOrEmpty(oldValue))
@@ -31,7 +31,7 @@ public static string ReplaceAll(string source, string oldValue, string newValue,
 ```
 
 **Метод для переворачивания строки**
-``` charp 
+``` csharp
  public static string Reverse(string source)
  {
      if (string.IsNullOrEmpty(source))
