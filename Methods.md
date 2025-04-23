@@ -1,4 +1,4 @@
-# Описание методов
+# Методы библиотеки
 **Метод для поиска всех подстрок в введенной строке**
 ``` csharp
 public static int[] FindAllOccurrences(string source, string substring)
@@ -17,4 +17,28 @@ public static int[] FindAllOccurrences(string source, string substring)
 
     return indices.ToArray();
 }
+```
+
+**Метод для замены всех вхождений подстроки в строке**
+``` charp
+public static string ReplaceAll(string source, string oldValue, string newValue, bool ignoreCase = false)
+{
+    if (string.IsNullOrEmpty(source) || string.IsNullOrEmpty(oldValue))
+        return source;
+
+    return source.Replace(oldValue, newValue, ignoreCase ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal);
+}
+```
+
+**Метод для переворачивания строки**
+``` charp 
+ public static string Reverse(string source)
+ {
+     if (string.IsNullOrEmpty(source))
+         return source;
+
+     char[] charArray = source.ToCharArray();
+     Array.Reverse(charArray);
+     return new string(charArray);
+ }
 ```
